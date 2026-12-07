@@ -1,6 +1,6 @@
 import { config } from 'dotenv'
 config()
-import minio from 'minio'
+import * as minio from 'minio'
 import fs from 'fs'
 import path from 'path'
 import { constrainedMemory } from 'process'
