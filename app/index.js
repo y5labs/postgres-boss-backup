@@ -1,4 +1,4 @@
-import inject from 'seacreature/lib/inject'
+import inject from 'seacreature/lib/inject.js'
 import pLimit from 'p-limit'
 import { exec, execSync } from 'child_process'
 import pg from 'pg'
